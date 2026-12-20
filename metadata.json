@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kerapuppy@proton.me",
+                "Name": "HazartD"
+            }
+        ],
+        "Category": "",
+        "Description": "NON-OFFICIAL. Fan made based in Breeze by the KDE VDG. Logo color picked from merch bag in milk2 steam page news. Backgroun image from milk1 main menu. Games by Nikita Kryukov. Aproveche que salia como poner un texto para aterrar a Milk-chan, soy mala jaja.",
+         
+        "Id": "milk",
+        "License": "GPLv2+",
+        "Name": "Fan Milk",
+        "Website": "https://github.com/HazartD"
+    },
+    "Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
+    "X-Plasma-APIVersion": "2"
+}
